@@ -1,0 +1,28 @@
+{
+  "description": "This is a reference schema for the render payload. Actual payloads are built programmatically by generator.py.",
+  "api_formats": {
+    "json2video": {
+      "description": "JSON2Video API expects a JSON payload with scenes array. Each scene has duration + elements array.",
+      "docs": "https://json2video.com/docs/",
+      "required_fields": ["scenes", "audio.voiceover", "subtitles"]
+    },
+    "shotstack": {
+      "description": "Shotstack API uses a timeline-based JSON structure with tracks and clips.",
+      "docs": "https://shotstack.io/docs/",
+      "required_fields": ["timeline.tracks"]
+    }
+  },
+  "scene_order": [
+    {"act": "hook", "duration_s": 3, "type": "bold_text"},
+    {"act": "problem", "duration_s": 12, "type": "code_with_red_overlay"},
+    {"act": "solution", "duration_s": 30, "type": "code_with_green_overlay"},
+    {"act": "pro_tip", "duration_s": 10, "type": "text_card"},
+    {"act": "cta", "duration_s": 5, "type": "follow_card"}
+  ],
+  "output": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "format": "mp4",
+    "bg_color": "#0D1117"
+  }
+}

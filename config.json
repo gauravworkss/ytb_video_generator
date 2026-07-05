@@ -1,0 +1,17 @@
+{
+  "topic_files": ["java8.json", "springboot3.json"],
+  "schedule": {
+    "time": "08:00",
+    "timezone": "UTC",
+    "daily": true
+  },
+  "render_api": "json2video",
+  "render_api_key": "",
+  "voiceover_voice": "en-US-Neural2-D",
+  "output_resolution": "1080x1920",
+  "fps": 30,
+  "n8n_webhook_url": "",
+  "hashtags": ["#Java", "#SpringBoot", "#BackendDev", "#DailyJavaTip"],
+  "title_prefix": "Java Tip",
+  "description_template": "Learn {feature} in 60 seconds!\n\n{full_explanation}\n\n#Java #SpringBoot #Coding"
+}

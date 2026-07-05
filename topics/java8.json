@@ -1,0 +1,183 @@
+[
+  {
+    "id": "j8-001",
+    "title": "Lambda Expressions: The Arrow That Changed Java",
+    "category": "java8",
+    "difficulty": "beginner",
+    "hook_style": "negative_constraint",
+    "code_snippet": "// Old way\nbutton.addActionListener(new ActionListener() {\n    public void actionPerformed(ActionEvent e) {\n        System.out.println(\"Clicked!\");\n    }\n});\n\n// Lambda\nbutton.addActionListener(e -> System.out.println(\"Clicked!\"));",
+    "status": "pending",
+    "tags": [
+      "lambda",
+      "functional"
+    ]
+  },
+  {
+    "id": "j8-002",
+    "title": "Stream API: filter + map + collect in One Line",
+    "category": "java8",
+    "difficulty": "beginner",
+    "hook_style": "transformation",
+    "code_snippet": "List<String> names = users.stream()\n    .filter(u -> u.getAge() > 18)\n    .map(User::getName)\n    .collect(Collectors.toList());",
+    "status": "pending",
+    "tags": [
+      "streams",
+      "functional"
+    ]
+  },
+  {
+    "id": "j8-003",
+    "title": "Optional<T>: Say Goodbye to Null Checks",
+    "category": "java8",
+    "difficulty": "beginner",
+    "hook_style": "anti_pattern",
+    "code_snippet": "// Before\nif (user != null && user.getEmail() != null) {\n    sendEmail(user.getEmail());\n}\n\n// After\nOptional.ofNullable(user)\n    .map(User::getEmail)\n    .ifPresent(EmailService::send);",
+    "status": "pending",
+    "tags": [
+      "optional",
+      "null-safety"
+    ]
+  },
+  {
+    "id": "j8-004",
+    "title": "Method References :: Clean Up Your Streams",
+    "category": "java8",
+    "difficulty": "intermediate",
+    "hook_style": "curiosity",
+    "code_snippet": "// Messy\nitems.stream()\n    .map(s -> s.toUpperCase())\n    .forEach(s -> System.out.println(s));\n\n// Clean\nitems.stream()\n    .map(String::toUpperCase)\n    .forEach(System.out::println);",
+    "status": "pending",
+    "tags": [
+      "method-reference",
+      "streams"
+    ]
+  },
+  {
+    "id": "j8-005",
+    "title": "Default Methods: Adding to Interfaces Without Breaking Code",
+    "category": "java8",
+    "difficulty": "intermediate",
+    "hook_style": "authority",
+    "code_snippet": "public interface Vehicle {\n    void start();\n    \n    default void honk() {\n        System.out.println(\"Beep!\");\n    }\n}",
+    "status": "pending",
+    "tags": [
+      "interfaces",
+      "default-methods"
+    ]
+  },
+  {
+    "id": "j8-006",
+    "title": "CompletableFuture: Async Without the Pain",
+    "category": "java8",
+    "difficulty": "advanced",
+    "hook_style": "secret_shortcut",
+    "code_snippet": "CompletableFuture.supplyAsync(() -> fetchData())\n    .thenApply(data -> process(data))\n    .thenAccept(result -> save(result))\n    .exceptionally(ex -> handleError(ex));",
+    "status": "pending",
+    "tags": [
+      "async",
+      "completablefuture"
+    ]
+  },
+  {
+    "id": "j8-007",
+    "title": "New Date & Time API: LocalDate > Date",
+    "category": "java8",
+    "difficulty": "beginner",
+    "hook_style": "negative_constraint",
+    "code_snippet": "// Old — mutable, confusing\nDate date = new Date();\n\n// New — immutable, fluent\nLocalDate today = LocalDate.now();\nLocalDate nextWeek = today.plusDays(7);",
+    "status": "pending",
+    "tags": [
+      "date-time",
+      "localdate"
+    ]
+  },
+  {
+    "id": "j8-008",
+    "title": "Parallel Streams: Speed Up Collections Instantly",
+    "category": "java8",
+    "difficulty": "intermediate",
+    "hook_style": "secret_shortcut",
+    "code_snippet": "long count = items.parallelStream()\n    .filter(i -> expensiveCheck(i))\n    .count();  // auto-splits across CPU cores",
+    "status": "pending",
+    "tags": [
+      "streams",
+      "parallel"
+    ]
+  },
+  {
+    "id": "j8-009",
+    "title": "Collectors.toMap: Lists to Maps in One Line",
+    "category": "java8",
+    "difficulty": "intermediate",
+    "hook_style": "transformation",
+    "code_snippet": "Map<Integer, User> userMap = users.stream()\n    .collect(Collectors.toMap(\n        User::getId,\n        Function.identity()\n    ));",
+    "status": "pending",
+    "tags": [
+      "streams",
+      "collectors"
+    ]
+  },
+  {
+    "id": "j8-010",
+    "title": "Functional Interfaces: @FunctionalInterface Annotation",
+    "category": "java8",
+    "difficulty": "beginner",
+    "hook_style": "curiosity",
+    "code_snippet": "@FunctionalInterface\npublic interface Transformer<T, R> {\n    R apply(T input);\n    // only ONE abstract method\n}",
+    "status": "pending",
+    "tags": [
+      "functional",
+      "interfaces"
+    ]
+  },
+  {
+    "id": "j8-011",
+    "title": "Stream.flatMap: Flatten Nested Collections",
+    "category": "java8",
+    "difficulty": "intermediate",
+    "hook_style": "anti_pattern",
+    "code_snippet": "List<List<String>> nested = ...;\nList<String> flat = nested.stream()\n    .flatMap(List::stream)\n    .collect(Collectors.toList());",
+    "status": "pending",
+    "tags": [
+      "streams",
+      "flatmap"
+    ]
+  },
+  {
+    "id": "j8-012",
+    "title": "Stream.reduce: Aggregate Like a Pro",
+    "category": "java8",
+    "difficulty": "intermediate",
+    "hook_style": "authority",
+    "code_snippet": "int sum = numbers.stream()\n    .reduce(0, Integer::sum);\n\nOptionalInt max = numbers.stream()\n    .mapToInt(Integer::intValue)\n    .max();",
+    "status": "pending",
+    "tags": [
+      "streams",
+      "reduce"
+    ]
+  },
+  {
+    "id": "j8-013",
+    "title": "Nashorn JavaScript Engine (Legacy)",
+    "category": "java8",
+    "difficulty": "advanced",
+    "hook_style": "curiosity",
+    "code_snippet": "ScriptEngine engine = new ScriptEngineManager()\n    .getEngineByName(\"nashorn\");\nengine.eval(\"print('Hello from JS!');\");",
+    "status": "pending",
+    "tags": [
+      "nashorn",
+      "scripting"
+    ]
+  },
+  {
+    "id": "j8-014",
+    "title": "Try-with-resources: AutoCloseable",
+    "category": "java8",
+    "difficulty": "beginner",
+    "hook_style": "curiosity",
+    "code_snippet": "",
+    "status": "pending",
+    "tags": [
+      "java8"
+    ]
+  }
+]

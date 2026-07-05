@@ -1,0 +1,46 @@
+{
+  "acts": {
+    "hook": {
+      "duration": "0-3s",
+      "purpose": "Stop the scroll — curiosity gap or bold claim",
+      "audio": "Hook line delivered energetically",
+      "on_screen": "Large bold text + relevant code snippet",
+      "visual_style": "Dark background, white/red text, 1-2 words highlighted"
+    },
+    "problem": {
+      "duration": "3-15s",
+      "purpose": "Show the pain — legacy code or common mistake",
+      "audio": "Explain what's wrong and why it matters",
+      "on_screen": "Ugly code with red ✗ overlay, problem circled",
+      "visual_style": "Code font, monospace, red highlights on anti-patterns"
+    },
+    "solution": {
+      "duration": "15-45s",
+      "purpose": "Teach the fix — clean code with one key insight",
+      "audio": "Walk through the solution code line by line",
+      "on_screen": "Clean solution code with green ✓, key line highlighted",
+      "visual_style": "Green highlights, progressive reveal of new code"
+    },
+    "pro_tip_cta": {
+      "duration": "45-60s",
+      "purpose": "Deliver extra value + drive action",
+      "audio": "Pro tip (1 sentence) + CTA (follow/save/comment)",
+      "on_screen": "Pro tip text + channel name + follow button",
+      "visual_style": "Clean card layout, brand colors, CTA button pulsing"
+    }
+  },
+  "video_metadata": {
+    "resolution": "1080x1920",
+    "format": "vertical",
+    "fps": 30,
+    "max_duration": 60,
+    "background_music": "low-fi coding beats, volume -25dB",
+    "font": "JetBrains Mono or Fira Code for code",
+    "font_body": "Inter or SF Pro for text overlays"
+  },
+  "hashtag_strategy": {
+    "youtube_shorts": ["#Java", "#SpringBoot", "#CodingTips", "{specific_tag}"],
+    "linkedin": ["#Java", "#SpringBoot", "#BackendDev", "#Coding"],
+    "x_twitter": ["#Java", "#SpringBoot", "#DevTip"]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "hook_styles": {
+    "negative_constraint": {
+      "pattern": "Stop doing X — do this instead",
+      "templates": [
+        "Stop writing {anti_pattern} — do this instead",
+        "Don't use {anti_pattern} in 2024 anymore",
+        "Stop {bad_habit} if you care about {benefit}",
+        "Never {anti_pattern} again after this trick",
+        "{mistake} kills your {metric} — here's the fix"
+      ],
+      "cta": "Save this to fix your code tomorrow",
+      "description": "Challenges common practice. Strongest engagement on LinkedIn/X."
+    },
+    "transformation": {
+      "pattern": "How I reduced/improved X by Y% using Z",
+      "templates": [
+        "How I cut {lines_of_code} to {few_lines} with {feature}",
+        "How I improved {metric} by {percentage}% using {feature}",
+        "From {bad_state} to {good_state} — {feature} makes it easy",
+        "I replaced {old_approach} with {new_approach} and got {result}",
+        "How {framework_version} makes {task} 10x easier"
+      ],
+      "cta": "Follow for more {category} optimization tips",
+      "description": "Shows before/after. High save rate."
+    },
+    "curiosity": {
+      "pattern": "Nobody talks about hidden feature X",
+      "templates": [
+        "Nobody talks about this hidden {feature} in {framework}",
+        "The {feature} feature in {framework} nobody told you about",
+        "Most devs don't know {framework} can do this",
+        "Hidden gem: {feature} in {framework}",
+        "This one {feature} will change how you {task}"
+      ],
+      "cta": "Follow to discover more hidden {framework} features",
+      "description": "Creates curiosity gap. Best for YouTube Shorts retention."
+    },
+    "anti_pattern": {
+      "pattern": "Common mistake most devs make",
+      "templates": [
+        "The #1 mistake devs make with {feature}",
+        "You're doing {feature} wrong (most devs do this)",
+        "This {feature} mistake costs you {bad_outcome}",
+        "99% of devs misuse {feature} — here's the right way",
+        "Why your {feature} code is {bad_result} (and how to fix it)"
+      ],
+      "cta": "Share this with a friend who makes this mistake",
+      "description": "High engagement from people validating their own knowledge."
+    },
+    "authority": {
+      "pattern": "Senior devs/production best practice",
+      "templates": [
+        "Senior devs always do this with {feature}",
+        "Production-ready {feature} — what seniors know",
+        "{framework_version} is a game changer for {task}",
+        "The right way to use {feature} in production",
+        "Industry best practice: {feature} in {context}"
+      ],
+      "cta": "Save for your next production review",
+      "description": "Status-driven. Works well on LinkedIn."
+    },
+    "secret_shortcut": {
+      "pattern": "Hidden shortcut that saves hours",
+      "templates": [
+        "This one-liner saves you {time} of boilerplate",
+        "The {feature} shortcut that {benefit}",
+        "Your IDE can auto-generate this — here's how",
+        "This {framework} annotation does {task} for you",
+        "One annotation = {lines_saved} lines of code"
+      ],
+      "cta": "Try this in your next project",
+      "description": "Lazy developer appeal. High shareability."
+    }
+  },
+  "act_structure": {
+    "hook": {
+      "duration_seconds": 3,
+      "style_rules": [
+        "Must open with a question, bold statement, or surprising claim",
+        "Display hook text in large white font over dark background",
+        "Use contrasting colors: red for mistakes, green for solutions"
+      ]
+    },
+    "problem": {
+      "duration_seconds": 12,
+      "style_rules": [
+        "Show the ugly/bad code with a visual indicator (red X, strikeout)",
+        "Keep code visible for minimum 5 seconds",
+        "Verbally explain why it's bad while showing",
+        "Overlay text: '😱 Avoid' or '❌ Common Mistake'"
+      ]
+    },
+    "solution": {
+      "duration_seconds": 30,
+      "style_rules": [
+        "Show the clean solution code",
+        "Use green checkmark overlay ✅",
+        "Highlight the key line(s) being discussed",
+        "Type or reveal code progressively for visual interest",
+        "Voiceover explains the 'why' not just the 'what'"
+      ]
+    },
+    "pro_tip_cta": {
+      "duration_seconds": 15,
+      "style_rules": [
+        "Pro tip: 1 actionable insight (performance/security/best practice)",
+        "CTA: explicit instruction to follow, save, or comment",
+        "Visual: channel name + follow button mockup",
+        "End screen: subscribe/follow overlay"
+      ]
+    }
+  }
+}

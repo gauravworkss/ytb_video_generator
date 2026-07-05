@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sb3-001",
+    "title": "Spring Boot 3: What Changed From 2.x",
+    "category": "springboot3",
+    "difficulty": "beginner",
+    "hook_style": "authority",
+    "code_snippet": "// Spring Boot 3 requires Java 17+\n// Jakarta EE 9+ (javax.* → jakarta.*)\n// GraalVM native images GA\n// Virtual threads support\n// Observability (Micrometer + OpenTelemetry)",
+    "status": "pending",
+    "tags": [
+      "spring-boot-3",
+      "migration"
+    ]
+  },
+  {
+    "id": "sb3-002",
+    "title": "Auto-Configuration: How Spring Boot Just Works",
+    "category": "springboot3",
+    "difficulty": "intermediate",
+    "hook_style": "curiosity",
+    "code_snippet": "@SpringBootApplication  // = @Configuration + @EnableAutoConfiguration + @ComponentScan\npublic class App {\n    public static void main(String[] args) {\n        SpringApplication.run(App.class, args);\n    }\n}",
+    "status": "pending",
+    "tags": [
+      "auto-configuration",
+      "basics"
+    ]
+  },
+  {
+    "id": "sb3-003",
+    "title": "Virtual Threads: Scale 1000x With No Effort",
+    "category": "springboot3",
+    "difficulty": "advanced",
+    "hook_style": "secret_shortcut",
+    "code_snippet": "# application.properties\nspring.threads.virtual.enabled=true\n\n// Now every @Async, Servlet, WebFlux handler\n// uses virtual threads automatically",
+    "status": "pending",
+    "tags": [
+      "virtual-threads",
+      "performance"
+    ]
+  },
+  {
+    "id": "sb3-004",
+    "title": "@ConfigurationProperties: Type-Safe Config",
+    "category": "springboot3",
+    "difficulty": "intermediate",
+    "hook_style": "anti_pattern",
+    "code_snippet": "@ConfigurationProperties(prefix = \"app.video\")\npublic record VideoConfig(\n    int lengthSeconds,\n    String defaultCategory,\n    boolean autoPublish\n) {}",
+    "status": "pending",
+    "tags": [
+      "configuration",
+      "properties"
+    ]
+  },
+  {
+    "id": "sb3-005",
+    "title": "GraalVM Native Images: Instant Startup",
+    "category": "springboot3",
+    "difficulty": "advanced",
+    "hook_style": "transformation",
+    "code_snippet": "// pom.xml\n<plugin>\n    <groupId>org.graalvm.buildtools</groupId>\n    <artifactId>native-maven-plugin</artifactId>\n</plugin>\n\n# build\nmvn -Pnative native:compile",
+    "status": "pending",
+    "tags": [
+      "graalvm",
+      "native-image"
+    ]
+  },
+  {
+    "id": "sb3-006",
+    "title": "Docker Compose Support: Zero Config Dev DB",
+    "category": "springboot3",
+    "difficulty": "intermediate",
+    "hook_style": "secret_shortcut",
+    "code_snippet": "// Just add docker-compose.yml with Postgres\n// Spring Boot 3.1+ auto-starts it on boot\nservices:\n  postgres:\n    image: postgres:16\n    environment:\n      POSTGRES_DB: mydb",
+    "status": "pending",
+    "tags": [
+      "docker",
+      "docker-compose"
+    ]
+  },
+  {
+    "id": "sb3-007",
+    "title": "Spring Boot 3 Actuator: Production-Ready in 1 Dep",
+    "category": "springboot3",
+    "difficulty": "beginner",
+    "hook_style": "negative_constraint",
+    "code_snippet": "// Add spring-boot-starter-actuator\n// Then: GET /actuator/health\n//       GET /actuator/metrics\n//       GET /actuator/info",
+    "status": "pending",
+    "tags": [
+      "actuator",
+      "monitoring"
+    ]
+  },
+  {
+    "id": "sb3-008",
+    "title": "ProblemDetails: RFC 7807 Error Responses",
+    "category": "springboot3",
+    "difficulty": "intermediate",
+    "hook_style": "authority",
+    "code_snippet": "@ExceptionHandler(UserNotFound.class)\nProblemDetail handle() {\n    return ProblemDetail.forStatusAndDetail(\n        HttpStatus.NOT_FOUND, \"User not found\");\n}",
+    "status": "pending",
+    "tags": [
+      "error-handling",
+      "rest"
+    ]
+  },
+  {
+    "id": "sb3-009",
+    "title": "Spring Boot 3 DevTools: Auto-Restart & LiveReload",
+    "category": "springboot3",
+    "difficulty": "beginner",
+    "hook_style": "secret_shortcut",
+    "code_snippet": "<!-- pom.xml -->\n<dependency>\n    <groupId>org.springframework.boot</groupId>\n    <artifactId>spring-boot-devtools</artifactId>\n    <optional>true</optional>\n</dependency>\n// Save → auto-restart 🚀",
+    "status": "pending",
+    "tags": [
+      "devtools",
+      "productivity"
+    ]
+  },
+  {
+    "id": "sb3-010",
+    "title": "Spring Boot Testing: @WebMvcTest Slice Test",
+    "category": "springboot3",
+    "difficulty": "intermediate",
+    "hook_style": "authority",
+    "code_snippet": "@WebMvcTest(UserController.class)\nclass UserControllerTest {\n    @Test\n    void shouldReturn200() {\n        mockMvc.perform(get(\"/users/1\"))\n            .andExpect(status().isOk());\n    }\n}",
+    "status": "pending",
+    "tags": [
+      "testing",
+      "mockmvc"
+    ]
+  },
+  {
+    "id": "sb3-011",
+    "title": "Spring Boot 3 Observability with Micrometer",
+    "category": "springboot3",
+    "difficulty": "advanced",
+    "hook_style": "authority",
+    "code_snippet": "@ObservationObserved\npublic Order findOrder(String id) {\n    // automatically tracked:\n    // - timing, error count, baggage\n    // shipped to Grafana/Prometheus\n}",
+    "status": "pending",
+    "tags": [
+      "observability",
+      "micrometer"
+    ]
+  },
+  {
+    "id": "sb3-012",
+    "title": "Spring Boot 3.2: @ContollerAdvice Global Exception",
+    "category": "springboot3",
+    "difficulty": "beginner",
+    "hook_style": "anti_pattern",
+    "code_snippet": "@RestControllerAdvice\nclass GlobalHandler {\n    @ExceptionHandler(AccessDeniedException.class)\n    ResponseEntity<?> handle() {\n        return ResponseEntity.status(403).build();\n    }\n}",
+    "status": "pending",
+    "tags": [
+      "error-handling",
+      "rest"
+    ]
+  }
+]
